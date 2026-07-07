@@ -1,0 +1,1 @@
+web: gunicorn nyoba1:app

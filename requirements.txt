@@ -1,0 +1,5 @@
+flask
+pypdf
+requests
+duckduckgo_search
+gunicorn
